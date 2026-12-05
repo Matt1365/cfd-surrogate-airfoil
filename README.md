@@ -75,7 +75,8 @@ results/    figures and metrics used in this README
 - Surrogate is valid only inside the sampled range (alpha -4..14 deg, Re 3.5e7..1.4e8)
 
 ## Author
-Matt — aerospace engineer (CFD, aerodynamics) working on machine learning for fluid mechanics. Bremen, Germany.
+Mahdi Asqarian — aerospace engineer (CFD, aerodynamics) working on machine learning for fluid mechanics. Bremen, Germany.
 
 ## License
-MIT
+Code in `scripts/` and `src/`: MIT (see `LICENSE`).
+The base case in `cases/airfoil_template/` is the `airFoil2D` tutorial shipped with OpenFOAM v2512 (www.openfoam.com) and remains under the OpenFOAM GPL-3.0 licence.
